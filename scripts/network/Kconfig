@@ -37,9 +37,10 @@ source scripts/network/ifupdown/Kconfig
 
 config INSTALL_WIFI
 	bool "Install wifi support"
-	default y if SOC_BCM
+    depends on EDGE
+    default y
 	help
-	  Install packages needed for using wifi adapters
+	  Install packages needed for using wifi adapters on Edge
 
 config INSTALL_LTE
 	bool "Install LTE support"

@@ -13,8 +13,8 @@ mmopt-$(CONFIG_WAIT_ONLINE) += --hook-dir='scripts/network/systemd-wait-online'
 
 mmopt-$(CONFIG_INSTALL_WIFI) += --hook-dir='scripts/network/wpasupplicant'
 pkgs-$(CONFIG_INSTALL_WIFI) += wpasupplicant,wireless-regdb,iw,rfkill
-pkgs-$(CONFIG_INSTALL_WIFI) += $(if $(findstring y,$(CONFIG_SOC_BCM)),firmware-brcm80211)
-pkgs-$(CONFIG_INSTALL_WIFI) += $(if $(findstring y,$(CONFIG_SOC_BCM)),bluez-firmware)
+pkgs-$(CONFIG_INSTALL_WIFI) += $(if $(findstring y,$(CONFIG_EDGE)),firmware-brcm80211)
+pkgs-$(CONFIG_INSTALL_WIFI) += $(if $(findstring y,$(CONFIG_EDGE)),bluez-firmware)
 pkgs-$(CONFIG_INSTALL_LTE) += unipi-lte,rfkill
 pkgs-$(CONFIG_INSTALL_WIREGUARD) += wireguard-tools
 
